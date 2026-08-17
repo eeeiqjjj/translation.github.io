@@ -190,7 +190,7 @@
     "BONDS_STATUS": "Bonds currently: %s\nBonds gained this run: %s",
     "PREMIUM_BOND_FARM_DESC": "Join the Ringta Discord and buy access for 500 Robux, make a video about this script, or boost the server.",
     "AUTO_FARM_BONDS_DESC": "Automatically farm bonds.",
-    "PREMIUM_LOCKED": "Premium only — boost the server or create content.",
+    "PREMIUM_LOCKED": "Premium - boost the server, buy for 500 robux",
     "CHECKING_PREMIUM": "Checking premium status...",
     "EXECUTOR_UNSUPPORTED": "Your executor may not support this feature.",
     "BOND_FARM_STARTED": "Farm started. Watch the YouTube video if you have not already.",
