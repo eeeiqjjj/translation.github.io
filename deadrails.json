@@ -188,7 +188,7 @@
     "BONDS_STATUS_UNKNOWN": "Bonds currently: Not sure yet\nBonds gained this run: 0",
     "BONDS_UNAVAILABLE": "Bond data is unavailable.\nBonds gained this run: 0",
     "BONDS_STATUS": "Bonds currently: %s\nBonds gained this run: %s",
-    "PREMIUM_BOND_FARM_DESC": "Join the Ringta Discord and buy access for 500 Robux, make a video about this script, or boost the server.",
+    "PREMIUM_BOND_FARM_DESC": "Join the Ringta Discord and buy access for 500 Robux, make a video about this script, or boost the server. THIS DOES NOT WORK IN THE PC EXECUTORS XENO AND SOLARA",
     "AUTO_FARM_BONDS_DESC": "Automatically farm bonds.",
     "PREMIUM_LOCKED": "Premium - boost the server, buy for 500 robux",
     "CHECKING_PREMIUM": "Checking premium status...",
