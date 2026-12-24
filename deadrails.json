@@ -174,6 +174,16 @@
     "FLY_REQUIREMENT": "This only works when you are sitting on a chair or turret.",
     "TRAIN_STATUS_EMPTY": "Time: Not found yet\nDistance: Not found yet",
     "TIME_VALUE": "Time: %s",
+    "AUTO_DRIVE": "Auto Drive Train",
+    "AUTO_DRIVE_DESC": "When you're in the train seat, this will automatically make it go forward.",
+    "BOND_FARMTHING": "NEW BOND FARM INFO",
+    "BOND_FARM_DESC": "Bond farm using horse class you need to open the crate and first and then saddle the horse and then press the toogle and it will work right now its not that good since its in beta but soon you should able to earn more bonds but yeah this is right now what stuff you get for now.",
+    "START_BOND": "Auto Bonds Beta Horse",
+    "START_BOND_DESC": "Auto farm bonds with the horse. Premium only.",
+    "BOND_TIME": "Auto Bonds TP Load Time",
+    "BOND_TIME_DESC": "How long to wait for bonds to load per TP (seconds). Premium only.",
+    "GIFT_STUFF": "If you want to get all classes and trains for 500 robux instead of premium",
+    "GIFT_STUFF_DESC": "I can gift you all classes and trains that cost bonds which currently cost like 3000-5000 bonds for 500 robux DM me ringta. in discord if you want to buy",
     "TIME_LAST_KNOWN": "Time: [Last known: %s] (%ds ago)",
     "TIME_NOT_FOUND": "Time: Not found yet",
     "DISTANCE_VALUE": "Distance: %s",
@@ -611,7 +621,17 @@
     "CONFIG_DELETE_OK": "Configuración eliminada '%s'.",
     "CONFIG_DELETE_FAILED": "No se pudo eliminar la configuración '%s'.",
     "CONFIG_REFRESHED_TITLE": "Configuraciones actualizadas",
-    "CONFIG_REFRESHED": "La lista de configuraciones guardadas está actualizada."
+    "CONFIG_REFRESHED": "La lista de configuraciones guardadas está actualizada.",
+    "AUTO_DRIVE": "Conducir automáticamente el tren hacia adelante.",
+    "AUTO_DRIVE_DESC": "Cuando estés sentado en el tren, muévelo automáticamente hacia adelante.",
+    "BOND_FARMTHING": "Información sobre cómo conseguir Bonds con el caballo",
+    "BOND_FARM_DESC": "Para conseguir Bonds con la clase Caballo, abre primero la caja, ensilla el caballo y luego pulsa el interruptor para empezar. Esta función está en fase beta y quizá todavía no funcione muy bien. Puede que en el futuro permita conseguir más Bonds. Estas son las funciones disponibles por ahora.",
+    "START_BOND": "Beta: conseguir Bonds automáticamente (Caballo)",
+    "START_BOND_DESC": "Consigue Bonds automáticamente usando el caballo. Solo para Premium.",
+    "BOND_TIME": "Tiempo de espera para cargar los Bonds tras teletransportarse",
+    "BOND_TIME_DESC": "Cuántos segundos esperar a que se carguen los Bonds después de cada teletransporte. Solo para Premium.",
+    "GIFT_STUFF": "¿Quieres todas las clases del juego y los trenes por 500 Robux en lugar de Premium?",
+    "GIFT_STUFF_DESC": "Puedo regalarte todas las clases del juego y los trenes que normalmente cuestan Bonds (entre 3.000 y 5.000 Bonds) por 500 Robux. Envíame un mensaje directo a Ringta por Discord si quieres comprarlos."
   },
   "pt": {
     "HOME": "Início",
@@ -918,7 +938,17 @@
     "CONFIG_DELETE_OK": "Configuração excluída '%s'.",
     "CONFIG_DELETE_FAILED": "Não foi possível excluir a configuração '%s'.",
     "CONFIG_REFRESHED_TITLE": "Configurações do atualizadas",
-    "CONFIG_REFRESHED": "A lista de configurações salvas está atualizada."
+    "CONFIG_REFRESHED": "A lista de configurações salvas está atualizada.",
+    "AUTO_DRIVE": "Conduz automaticamente o trem para frente",
+    "AUTO_DRIVE_DESC": "Quando você estiver sentado no trem, mova-o automaticamente para frente.",
+    "BOND_FARMTHING": "Informações sobre como ganhar Bonds com o cavalo",
+    "BOND_FARM_DESC": "Para ganhar Bonds com a classe Cavalo, abra primeiro a caixa, coloque a sela no cavalo e depois pressione o botão para começar. Este recurso está em fase beta e talvez ainda não funcione muito bem. No futuro, poderá permitir ganhar mais Bonds. Estas são as opções disponíveis por enquanto.",
+    "START_BOND": "Beta: ganhar Bonds automaticamente (Cavalo)",
+    "START_BOND_DESC": "Ganhe Bonds automaticamente usando o cavalo. Somente Premium.",
+    "BOND_TIME": "Tempo de espera para carregar Bonds após o teleporte",
+    "BOND_TIME_DESC": "Quantos segundos esperar para os Bonds carregarem após cada teleporte. Somente Premium.",
+    "GIFT_STUFF": "Quer todas as classes do jogo e os trens por 500 Robux em vez de Premium?",
+    "GIFT_STUFF_DESC": "Posso presentear você com todas as classes do jogo e os trens que normalmente custam Bonds (cerca de 3.000 a 5.000 Bonds) por 500 Robux. Envie uma mensagem direta para Ringta no Discord se quiser comprar."
   },
   "fr": {
     "HOME": "Accueil",
@@ -1225,7 +1255,17 @@
     "CONFIG_DELETE_OK": "Configuration supprimée '%s'.",
     "CONFIG_DELETE_FAILED": "Impossible de supprimer la configuration « %s ».",
     "CONFIG_REFRESHED_TITLE": "Configurations actualisées",
-    "CONFIG_REFRESHED": "La liste de configuration enregistrée est à jour."
+    "CONFIG_REFRESHED": "La liste de configuration enregistrée est à jour.",
+    "AUTO_DRIVE": "Faire avancer automatiquement le train",
+    "AUTO_DRIVE_DESC": "Lorsque vous êtes assis dans le train, avancez-le automatiquement.",
+    "BOND_FARMTHING": "Comment obtenir des Bonds avec la classe Cheval",
+    "BOND_FARM_DESC": "Pour obtenir des Bonds avec la classe Cheval, ouvrez d'abord la caisse, sellez le cheval, puis appuyez sur le bouton pour commencer. Cette fonctionnalité est en version bêta et peut ne pas très bien fonctionner pour le moment. Elle pourrait permettre d'obtenir plus de Bonds à l'avenir. Voici les options actuellement disponibles.",
+    "START_BOND": "Bêta : obtenir des Bonds automatiquement (Cheval)",
+    "START_BOND_DESC": "Obtenez automatiquement des Bonds avec le cheval. Premium uniquement.",
+    "BOND_TIME": "Délai d'attente pour charger les Bonds après la téléportation",
+    "BOND_TIME_DESC": "Nombre de secondes à attendre pour que les Bonds se chargent après chaque téléportation. Premium uniquement.",
+    "GIFT_STUFF": "Vous voulez toutes les classes de personnage et tous les types de train du jeu pour 500 Robux au lieu de Premium ?",
+    "GIFT_STUFF_DESC": "Pour 500 Robux, je peux vous offrir toutes les classes de personnage et tous les types de train du jeu. Ils coûtent normalement entre 3 000 et 5 000 Bonds. Envoyez un message privé à Ringta sur Discord si vous voulez les acheter."
   },
   "de": {
     "HOME": "Startseite",
@@ -1532,7 +1572,17 @@
     "CONFIG_DELETE_OK": "Konfiguration „%s“ gelöscht.",
     "CONFIG_DELETE_FAILED": "Die Konfiguration „%s“ konnte nicht gelöscht werden.",
     "CONFIG_REFRESHED_TITLE": "Konfigurationen aktualisiert",
-    "CONFIG_REFRESHED": "Die gespeicherte Konfigurationsliste ist aktuell."
+    "CONFIG_REFRESHED": "Die gespeicherte Konfigurationsliste ist aktuell.",
+    "AUTO_DRIVE": "Fahren Sie den Zug automatisch vorwärts",
+    "AUTO_DRIVE_DESC": "Wenn Sie im Zug sitzen, bewegen Sie ihn automatisch vorwärts.",
+    "BOND_FARMTHING": "So erhältst du Bonds mit der Pferdeklasse",
+    "BOND_FARM_DESC": "Um mit der Pferdeklasse Bonds zu erhalten, öffne zuerst die Kiste, lege dem Pferd den Sattel an und drücke dann zum Starten den Schalter. Die Funktion ist noch in der Beta und funktioniert möglicherweise nicht zuverlässig. In Zukunft kannst du damit vielleicht mehr Bonds erhalten. Das sind die aktuell verfügbaren Funktionen.",
+    "START_BOND": "Beta: Bonds automatisch erhalten (Pferd)",
+    "START_BOND_DESC": "Erhalte automatisch Bonds mit dem Pferd. Nur mit Premium.",
+    "BOND_TIME": "Wartezeit zum Laden der Bonds nach dem Teleport",
+    "BOND_TIME_DESC": "Wie viele Sekunden nach jedem Teleport gewartet werden soll, bis die Bonds geladen sind. Nur mit Premium.",
+    "GIFT_STUFF": "Möchtest du alle Charakterklassen und Zugtypen im Spiel für 500 Robux statt Premium?",
+    "GIFT_STUFF_DESC": "Für 500 Robux kann ich dir alle Charakterklassen und Zugtypen im Spiel schenken. Normalerweise kosten sie 3.000–5.000 Bonds. Schreib Ringta eine Direktnachricht auf Discord, wenn du sie kaufen möchtest."
   },
   "ru": {
     "HOME": "Главная",
@@ -1839,7 +1889,17 @@
     "CONFIG_DELETE_OK": "Удалена конфигурация «%s».",
     "CONFIG_DELETE_FAILED": "Не удалось удалить конфигурацию «%s».",
     "CONFIG_REFRESHED_TITLE": "Конфигурации обновлены.",
-    "CONFIG_REFRESHED": "Список сохраненных конфигураций обновлен."
+    "CONFIG_REFRESHED": "Список сохраненных конфигураций обновлен.",
+    "AUTO_DRIVE": "Автоматически вести поезд вперед.",
+    "AUTO_DRIVE_DESC": "Когда вы сидите в поезде, автоматически переместите его вперед.",
+    "BOND_FARMTHING": "Как получать Bonds с классом «Лошадь»",
+    "BOND_FARM_DESC": "Чтобы получать Bonds с помощью класса «Лошадь», сначала откройте ящик, оседлайте лошадь, затем нажмите переключатель, чтобы начать. Функция находится в бета-тестировании и пока может работать нестабильно. В будущем с её помощью, возможно, можно будет получать больше Bonds. Сейчас доступны следующие функции.",
+    "START_BOND": "Бета: автоматически получать Bonds (Лошадь)",
+    "START_BOND_DESC": "Автоматически получайте Bonds с помощью лошади. Только Premium.",
+    "BOND_TIME": "Время ожидания загрузки Bonds после телепортации",
+    "BOND_TIME_DESC": "Сколько секунд ждать загрузки Bonds после каждой телепортации. Только Premium.",
+    "GIFT_STUFF": "Хотите получить все игровые классы персонажей и поезда за 500 Robux вместо Premium?",
+    "GIFT_STUFF_DESC": "За 500 Robux я могу подарить вам все игровые классы персонажей и поезда. Обычно они стоят 3 000–5 000 Bonds. Чтобы купить их, напишите Ringta в личные сообщения Discord."
   },
   "tr": {
     "HOME": "Ana Sayfa",
@@ -2146,7 +2206,17 @@
     "CONFIG_DELETE_OK": "'%s' yapılandırması silindi.",
     "CONFIG_DELETE_FAILED": "'%s' yapılandırması silinemedi.",
     "CONFIG_REFRESHED_TITLE": "Yapılandırmaları yenilendi",
-    "CONFIG_REFRESHED": "Kaydedilen konfigürasyon listesi güncel."
+    "CONFIG_REFRESHED": "Kaydedilen konfigürasyon listesi güncel.",
+    "AUTO_DRIVE": "Treni otomatik olarak ileri doğru sür",
+    "AUTO_DRIVE_DESC": "Trende oturduğunuzda treni otomatik olarak ileri hareket ettirin.",
+    "BOND_FARMTHING": "Horse karakter sınıfıyla Bonds nasıl edinilir",
+    "BOND_FARM_DESC": "At karakter sınıfını kullanarak Bonds'i almak için önce sandığı açın, eyeri atın üzerine koyun ve ardından başlamak için açma/kapatma düğmesine basın. Bu özellik beta aşamasındadır ve henüz iyi çalışmayabilir. Gelecekte daha fazla Bonds elde etmenize olanak sağlayabilir. Bunlar şu anda mevcut olan özelliklerdir.",
+    "START_BOND": "Beta: Bonds'i otomatik olarak edinin (At)",
+    "START_BOND_DESC": "Atı kullanarak otomatik olarak Bonds'i edinin. Yalnızca Premium.",
+    "BOND_TIME": "Işınlanmadan sonra Bonds'in yüklenmesi için bekleme süresi",
+    "BOND_TIME_DESC": "Her ışınlanmadan sonra Bonds'in yüklenmesi için kaç saniye bekleneceği. Yalnızca Premium.",
+    "GIFT_STUFF": "Premium yerine 500 Robux karşılığında oyundaki tüm karakter sınıflarını ve trenleri mi istiyorsunuz?",
+    "GIFT_STUFF_DESC": "Normalde 3.000–5.000 Bonds değerindeki tüm oyun içi karakter sınıflarını ve trenleri 500 Robux karşılığında hediye edebilirim. Satın almak isterseniz Discord'dan Ringta'ya doğrudan mesaj gönderin."
   },
   "ko": {
     "HOME": "홈",
@@ -2453,7 +2523,17 @@
     "CONFIG_DELETE_OK": "'%s' 구성을 삭제했습니다.",
     "CONFIG_DELETE_FAILED": "'%s' 구성을 삭제할 수 없습니다.",
     "CONFIG_REFRESHED_TITLE": "구성이 새로 고쳐졌습니다.",
-    "CONFIG_REFRESHED": "저장된 구성 목록이 최신입니다."
+    "CONFIG_REFRESHED": "저장된 구성 목록이 최신입니다.",
+    "AUTO_DRIVE": "열차를 자동으로 전진시킵니다.",
+    "AUTO_DRIVE_DESC": "열차에 탑승하면 자동으로 앞으로 이동합니다.",
+    "BOND_FARMTHING": "말 캐릭터 클래스로 Bonds를 얻는 방법",
+    "BOND_FARM_DESC": "말 캐릭터 클래스를 사용하여 Bonds를 얻으려면 먼저 상자를 열고 말에 안장을 놓은 다음 토글을 눌러 시작하십시오. 이 기능은 베타 버전이므로 아직 제대로 작동하지 않을 수 있습니다. 앞으로 더 많은 Bonds를 얻을 수 있을 것입니다. 현재 사용할 수 있는 기능은 다음과 같습니다.",
+    "START_BOND": "베타: 자동으로 Bonds 가져오기(말)",
+    "START_BOND_DESC": "말을 사용하여 자동으로 Bonds를 얻습니다. Premium에만 해당됩니다.",
+    "BOND_TIME": "텔레포트 후 Bonds가 로드될 때까지의 대기 시간",
+    "BOND_TIME_DESC": "각 텔레포트 후 Bonds가 로드될 때까지 기다리는 시간(초)입니다. Premium에만 해당됩니다.",
+    "GIFT_STUFF": "Premium 대신 500 Robux에 대한 모든 게임 내 캐릭터 클래스와 열차 유형을 원하십니까?",
+    "GIFT_STUFF_DESC": "Robux 500개로 게임 내 모든 캐릭터 클래스와 열차 유형을 선물해 드릴 수 있습니다. 일반적으로 비용은 3,000–5,000 Bonds입니다. 구매를 원하시면 Discord에서 Ringta에게 직접 메시지를 보내세요."
   },
   "zh-cn": {
     "HOME": "主页",
@@ -2760,7 +2840,17 @@
     "CONFIG_DELETE_OK": "已删除配置“%s”。",
     "CONFIG_DELETE_FAILED": "无法删除配置“%s”。",
     "CONFIG_REFRESHED_TITLE": "配置已刷新",
-    "CONFIG_REFRESHED": "保存的配置列表是最新的。"
+    "CONFIG_REFRESHED": "保存的配置列表是最新的。",
+    "AUTO_DRIVE": "自动驱动列车前进",
+    "AUTO_DRIVE_DESC": "当您坐在火车上时，自动向前移动。",
+    "BOND_FARMTHING": "如何通过 Horse 角色类获得 Bonds",
+    "BOND_FARM_DESC": "要使用 Horse 角色类获取 Bonds，请先打开板条箱，将马鞍放在马身上，然后按下切换按钮开始。此功能尚处于测试阶段，可能还无法正常工作。它可能会让您将来获得更多的Bonds。这些是当前可用的功能。",
+    "START_BOND": "Beta：自动获取Bonds（马）",
+    "START_BOND_DESC": "使用坐骑自动获得Bonds。仅限 Premium。",
+    "BOND_TIME": "传送后等待 Bonds 加载的时间",
+    "BOND_TIME_DESC": "每次传送后等待 Bonds 加载的秒数。仅限 Premium。",
+    "GIFT_STUFF": "想要 500 Robux 而不是 Premium 的所有游戏角色类别和火车类型？",
+    "GIFT_STUFF_DESC": "只要 500 Robux，我就可以赠送给您所有游戏中的角色类别和火车类型。它们通常花费 3,000–5,000 Bonds。如果您想购买，请在 Discord 上直接向 Ringta 发送消息。"
   },
   "ar": {
     "HOME": "الرئيسية",
@@ -3067,7 +3157,17 @@
     "CONFIG_DELETE_OK": "تم حذف التكوين \"%s\".",
     "CONFIG_DELETE_FAILED": "تعذر حذف التكوين \"%s\".",
     "CONFIG_REFRESHED_TITLE": "تم تحديث تكوينات",
-    "CONFIG_REFRESHED": "قائمة التكوين المحفوظة محدثة."
+    "CONFIG_REFRESHED": "قائمة التكوين المحفوظة محدثة.",
+    "AUTO_DRIVE": "يقود القطار تلقائيًا إلى الأمام",
+    "AUTO_DRIVE_DESC": "عندما تجلس في القطار، قم بتحريكه تلقائيًا للأمام.",
+    "BOND_FARMTHING": "كيفية الحصول على Bonds مع فئة الحصان",
+    "BOND_FARM_DESC": "للحصول على Bonds باستخدام فئة الحصان، افتح الصندوق أولاً، ثم ضع السرج على الحصان، ثم اضغط على زر التبديل للبدء. هذه الميزة في مرحلة تجريبية وقد لا تعمل بشكل جيد حتى الآن. قد يتيح لك الحصول على المزيد من Bonds في المستقبل. هذه هي الميزات المتوفرة حاليا.",
+    "START_BOND": "النسخة التجريبية: احصل على Bonds تلقائيًا (الحصان)",
+    "START_BOND_DESC": "احصل تلقائيًا على Bonds باستخدام الحصان. Premium فقط.",
+    "BOND_TIME": "انتظر وقت تحميل Bonds بعد النقل الآني",
+    "BOND_TIME_DESC": "كم ثانية تنتظر حتى يتم تحميل Bonds بعد كل نقل فوري. Premium فقط.",
+    "GIFT_STUFF": "هل تريد الحصول على جميع فئات الشخصيات والقطارات (مركبات السكك الحديدية) داخل اللعبة مقابل 500 Robux بدلاً من Premium؟",
+    "GIFT_STUFF_DESC": "مقابل 500 Robux، يمكنني أن أقدم لك جميع فئات الشخصيات والقطارات (مركبات السكك الحديدية) داخل اللعبة. تكلف عادةً ما بين 3000 إلى 5000 Bonds. أرسل Ringta رسالة مباشرة على Discord إذا كنت ترغب في شرائها."
   },
   "hi": {
     "HOME": "होम",
@@ -3374,7 +3474,17 @@
     "CONFIG_DELETE_OK": "हटाया गया कॉन्फ़िगरेशन '%s'।",
     "CONFIG_DELETE_FAILED": "कॉन्फ़िगरेशन '%s' को हटाया नहीं जा सका।",
     "CONFIG_REFRESHED_TITLE": "कॉन्फ़िगरेशन ताज़ा किया गया",
-    "CONFIG_REFRESHED": "सहेजी गई कॉन्फ़िगरेशन सूची अद्यतित है।"
+    "CONFIG_REFRESHED": "सहेजी गई कॉन्फ़िगरेशन सूची अद्यतित है।",
+    "AUTO_DRIVE": "स्वचालित रूप से ट्रेन को आगे बढ़ाएं",
+    "AUTO_DRIVE_DESC": "जब आप ट्रेन में बैठे हों, तो इसे स्वचालित रूप से आगे बढ़ाएं।",
+    "BOND_FARMTHING": "हॉर्स क्लास के साथ Bonds कैसे प्राप्त करें",
+    "BOND_FARM_DESC": "हॉर्स क्लास का उपयोग करके Bonds प्राप्त करने के लिए, पहले टोकरा खोलें, घोड़े पर काठी रखें, फिर शुरू करने के लिए टॉगल दबाएँ। यह सुविधा बीटा में है और हो सकता है कि अभी तक ठीक से काम न करे। यह आपको भविष्य में और अधिक Bonds प्राप्त करने दे सकता है। ये वर्तमान में उपलब्ध सुविधाएँ हैं।",
+    "START_BOND": "बीटा: स्वचालित रूप से Bonds प्राप्त करें (घोड़ा)",
+    "START_BOND_DESC": "घोड़े का उपयोग करके स्वचालित रूप से Bonds प्राप्त करें। केवल Premium।",
+    "BOND_TIME": "टेलीपोर्ट के बाद Bonds के लोड होने तक प्रतीक्षा करें",
+    "BOND_TIME_DESC": "प्रत्येक टेलीपोर्ट के बाद Bonds को लोड होने के लिए कितने सेकंड इंतजार करना होगा। केवल Premium।",
+    "GIFT_STUFF": "Premium के बजाय 500 Robux के लिए सभी इन-गेम चरित्र वर्ग और ट्रेनें (रेल वाहन) चाहते हैं?",
+    "GIFT_STUFF_DESC": "500 Robux के लिए, मैं आपको सभी इन-गेम कैरेक्टर क्लास और ट्रेनें (रेल वाहन) उपहार में दे सकता हूं। इनकी कीमत आम तौर पर 3,000-5,000 Bonds होती है। यदि आप उन्हें खरीदना चाहते हैं तो Ringta को Discord पर सीधा संदेश भेजें।"
   },
   "bn": {
     "HOME": "হোম",
@@ -3681,7 +3791,17 @@
     "CONFIG_DELETE_OK": "মুছে ফেলা কনফিগারেশন '%s'।",
     "CONFIG_DELETE_FAILED": "কনফিগারেশন '%s' মুছে ফেলা যায়নি।",
     "CONFIG_REFRESHED_TITLE": "কনফিগারেশন রিফ্রেশ করা হয়েছে৷",
-    "CONFIG_REFRESHED": "সংরক্ষিত কনফিগারেশন তালিকা আপ টু ডেট।"
+    "CONFIG_REFRESHED": "সংরক্ষিত কনফিগারেশন তালিকা আপ টু ডেট।",
+    "AUTO_DRIVE": "স্বয়ংক্রিয়ভাবে ট্রেনটি এগিয়ে নিয়ে যান",
+    "AUTO_DRIVE_DESC": "আপনি যখন ট্রেনে বসে থাকবেন, তখন স্বয়ংক্রিয়ভাবে এটিকে এগিয়ে নিয়ে যান।",
+    "BOND_FARMTHING": "হর্স ক্লাসের সাথে কীভাবে Bonds পাবেন",
+    "BOND_FARM_DESC": "হর্স ক্লাস ব্যবহার করে Bonds পেতে, প্রথমে ক্রেটটি খুলুন, ঘোড়ায় জিন রাখুন, তারপর শুরু করতে টগল টিপুন। এই বৈশিষ্ট্যটি বিটাতে রয়েছে এবং এখনও ভাল কাজ নাও করতে পারে৷ এটি আপনাকে ভবিষ্যতে আরও Bonds পেতে দিতে পারে। এই বৈশিষ্ট্য বর্তমানে উপলব্ধ.",
+    "START_BOND": "বিটা: স্বয়ংক্রিয়ভাবে Bonds পান (ঘোড়া)",
+    "START_BOND_DESC": "ঘোড়া ব্যবহার করে স্বয়ংক্রিয়ভাবে Bonds পান৷ Premium শুধুমাত্র।",
+    "BOND_TIME": "টেলিপোর্টের পরে Bonds লোড হওয়ার জন্য অপেক্ষা করার সময়",
+    "BOND_TIME_DESC": "প্রতিটি টেলিপোর্টের পরে Bonds লোড হওয়ার জন্য কত সেকেন্ড অপেক্ষা করতে হবে। Premium শুধুমাত্র।",
+    "GIFT_STUFF": "Premium এর পরিবর্তে 500 Robux-এর জন্য সমস্ত ইন-গেম চরিত্র ক্লাস এবং ট্রেন (রেল যান) চান?",
+    "GIFT_STUFF_DESC": "500 Robux এর জন্য, আমি আপনাকে সমস্ত ইন-গেম চরিত্র ক্লাস এবং ট্রেন (রেল যান) উপহার দিতে পারি। এগুলোর দাম সাধারণত 3,000-5,000 Bonds। আপনি যদি সেগুলি কিনতে চান তাহলে Ringta কে Discord-এ একটি সরাসরি বার্তা পাঠান৷"
   },
   "ta": {
     "HOME": "முகப்பு",
@@ -3988,7 +4108,17 @@
     "CONFIG_DELETE_OK": "'%s' உள்ளமைவு நீக்கப்பட்டது.",
     "CONFIG_DELETE_FAILED": "'%s' உள்ளமைவை நீக்க முடியவில்லை.",
     "CONFIG_REFRESHED_TITLE": "உள்ளமைவுகள் புதுப்பிக்கப்பட்டன",
-    "CONFIG_REFRESHED": "சேமிக்கப்பட்ட உள்ளமைவு பட்டியல் புதுப்பித்த நிலையில் உள்ளது."
+    "CONFIG_REFRESHED": "சேமிக்கப்பட்ட உள்ளமைவு பட்டியல் புதுப்பித்த நிலையில் உள்ளது.",
+    "AUTO_DRIVE": "தானாக ரயிலை முன்னோக்கி இயக்கவும்",
+    "AUTO_DRIVE_DESC": "நீங்கள் ரயிலில் அமர்ந்திருக்கும் போது, அதை தானாகவே முன்னோக்கி நகர்த்தவும்.",
+    "BOND_FARMTHING": "குதிரை வகுப்பில் Bonds ஐ எவ்வாறு பெறுவது",
+    "BOND_FARM_DESC": "குதிரை வகுப்பைப் பயன்படுத்தி Bonds ஐப் பெற, முதலில் க்ரேட்டைத் திறந்து, குதிரையின் மீது சேணத்தை வைத்து, பின்னர் தொடங்குவதற்கு மாற்று அழுத்தத்தை அழுத்தவும். இந்த அம்சம் பீட்டாவில் உள்ளது மற்றும் இன்னும் சரியாக வேலை செய்யாமல் போகலாம். இது எதிர்காலத்தில் அதிக Bonds ஐப் பெற உங்களை அனுமதிக்கலாம். இவைதான் தற்போது கிடைக்கும் அம்சங்கள்.",
+    "START_BOND": "பீட்டா: Bonds ஐ தானாகப் பெறுங்கள் (குதிரை)",
+    "START_BOND_DESC": "குதிரையைப் பயன்படுத்தி தானாகவே Bondsஐப் பெறவும். Premium மட்டும்.",
+    "BOND_TIME": "டெலிபோர்ட்டுக்குப் பிறகு Bonds ஏற்றப்படும் வரை காத்திருக்கவும்",
+    "BOND_TIME_DESC": "ஒவ்வொரு டெலிபோர்ட்டுக்குப் பிறகும் Bonds ஏற்றப்படுவதற்கு எத்தனை வினாடிகள் காத்திருக்க வேண்டும். Premium மட்டும்.",
+    "GIFT_STUFF": "Premiumக்குப் பதிலாக 500 Robuxக்கான அனைத்து கேம் கேரக்டர் வகுப்புகளும் ரயில்களும் (ரயில் வாகனங்கள்) வேண்டுமா?",
+    "GIFT_STUFF_DESC": "500 Robux க்கு, நான் உங்களுக்கு அனைத்து கேம் கேரக்டர் வகுப்புகளையும் ரயில்களையும் (ரயில் வாகனங்கள்) பரிசளிக்க முடியும். அவற்றின் விலை பொதுவாக 3,000–5,000 Bonds. நீங்கள் வாங்க விரும்பினால் Ringta க்கு Discord இல் நேரடி செய்தியை அனுப்பவும்."
   },
   "pa": {
     "HOME": "ਮੁੱਖ",
@@ -4295,7 +4425,17 @@
     "CONFIG_DELETE_OK": "ਮਿਟਾਈ ਗਈ ਸੰਰਚਨਾ '%s'।",
     "CONFIG_DELETE_FAILED": "'%s' ਸੰਰਚਨਾ ਨੂੰ ਮਿਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਿਆ।",
     "CONFIG_REFRESHED_TITLE": "ਸੰਰਚਨਾਵਾਂ ਨੂੰ ਤਾਜ਼ਾ ਕੀਤਾ ਗਿਆ",
-    "CONFIG_REFRESHED": "ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਸੰਰਚਨਾ ਸੂਚੀ ਅੱਪ ਟੂ ਡੇਟ ਹੈ।"
+    "CONFIG_REFRESHED": "ਸੁਰੱਖਿਅਤ ਕੀਤੀ ਸੰਰਚਨਾ ਸੂਚੀ ਅੱਪ ਟੂ ਡੇਟ ਹੈ।",
+    "AUTO_DRIVE": "ਆਟੋਮੈਟਿਕਲੀ ਟ੍ਰੇਨ ਨੂੰ ਅੱਗੇ ਚਲਾਓ",
+    "AUTO_DRIVE_DESC": "ਜਦੋਂ ਤੁਸੀਂ ਰੇਲਗੱਡੀ ਵਿੱਚ ਬੈਠੇ ਹੋ, ਤਾਂ ਇਸਨੂੰ ਆਪਣੇ ਆਪ ਅੱਗੇ ਵਧਾਓ।",
+    "BOND_FARMTHING": "ਹਾਰਸ ਕਲਾਸ ਨਾਲ Bonds ਕਿਵੇਂ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ",
+    "BOND_FARM_DESC": "ਹਾਰਸ ਕਲਾਸ ਦੀ ਵਰਤੋਂ ਕਰਦੇ ਹੋਏ Bonds ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ, ਪਹਿਲਾਂ ਕਰੇਟ ਖੋਲ੍ਹੋ, ਘੋੜੇ 'ਤੇ ਕਾਠੀ ਪਾਓ, ਫਿਰ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਟੌਗਲ ਨੂੰ ਦਬਾਓ। ਇਹ ਵਿਸ਼ੇਸ਼ਤਾ ਬੀਟਾ ਵਿੱਚ ਹੈ ਅਤੇ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਅਜੇ ਤੱਕ ਚੰਗੀ ਤਰ੍ਹਾਂ ਕੰਮ ਨਾ ਕਰੇ। ਇਹ ਤੁਹਾਨੂੰ ਭਵਿੱਖ ਵਿੱਚ ਹੋਰ Bonds ਪ੍ਰਾਪਤ ਕਰ ਸਕਦਾ ਹੈ। ਇਹ ਇਸ ਵੇਲੇ ਉਪਲਬਧ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਹਨ।",
+    "START_BOND": "ਬੀਟਾ: Bonds ਆਪਣੇ ਆਪ ਪ੍ਰਾਪਤ ਕਰੋ (ਘੋੜਾ)",
+    "START_BOND_DESC": "ਘੋੜੇ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਆਪਣੇ ਆਪ Bonds ਪ੍ਰਾਪਤ ਕਰੋ। Premium ਸਿਰਫ਼।",
+    "BOND_TIME": "ਟੈਲੀਪੋਰਟ ਤੋਂ ਬਾਅਦ Bonds ਲੋਡ ਹੋਣ ਲਈ ਸਮਾਂ ਉਡੀਕ ਕਰੋ",
+    "BOND_TIME_DESC": "ਹਰੇਕ ਟੈਲੀਪੋਰਟ ਤੋਂ ਬਾਅਦ Bonds ਲੋਡ ਹੋਣ ਲਈ ਕਿੰਨੇ ਸਕਿੰਟ ਉਡੀਕ ਕਰਨੀ ਹੈ। Premium ਸਿਰਫ਼।",
+    "GIFT_STUFF": "Premium ਦੀ ਬਜਾਏ 500 Robux ਲਈ ਸਾਰੀਆਂ ਇਨ-ਗੇਮ ਅੱਖਰ ਕਲਾਸਾਂ ਅਤੇ ਰੇਲ ਗੱਡੀਆਂ (ਰੇਲ ਵਾਹਨ) ਚਾਹੁੰਦੇ ਹੋ?",
+    "GIFT_STUFF_DESC": "500 Robux ਲਈ, ਮੈਂ ਤੁਹਾਨੂੰ ਸਾਰੀਆਂ ਇਨ-ਗੇਮ ਚਰਿੱਤਰ ਕਲਾਸਾਂ ਅਤੇ ਰੇਲ ਗੱਡੀਆਂ (ਰੇਲ ਵਾਹਨ) ਤੋਹਫ਼ੇ ਵਿੱਚ ਦੇ ਸਕਦਾ ਹਾਂ। ਇਹਨਾਂ ਦੀ ਕੀਮਤ ਆਮ ਤੌਰ 'ਤੇ 3,000–5,000 Bonds ਹੁੰਦੀ ਹੈ। ਜੇਕਰ ਤੁਸੀਂ ਉਹਨਾਂ ਨੂੰ ਖਰੀਦਣਾ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ Ringta ਨੂੰ Discord 'ਤੇ ਸਿੱਧਾ ਸੁਨੇਹਾ ਭੇਜੋ।"
   },
   "ur": {
     "HOME": "ہوم",
@@ -4602,7 +4742,17 @@
     "CONFIG_DELETE_OK": "حذف شدہ کنفیگریشن '%s'۔",
     "CONFIG_DELETE_FAILED": "کنفیگریشن '%s' کو حذف نہیں کیا جا سکا۔",
     "CONFIG_REFRESHED_TITLE": "کنفیگریشنز کو تازہ کر دیا گیا۔",
-    "CONFIG_REFRESHED": "محفوظ کردہ کنفیگریشن لسٹ اپ ٹو ڈیٹ ہے۔"
+    "CONFIG_REFRESHED": "محفوظ کردہ کنفیگریشن لسٹ اپ ٹو ڈیٹ ہے۔",
+    "AUTO_DRIVE": "خودکار طور پر ٹرین کو آگے بڑھائیں۔",
+    "AUTO_DRIVE_DESC": "جب آپ ٹرین میں بیٹھے ہوں تو اسے خود بخود آگے بڑھائیں۔",
+    "BOND_FARMTHING": "ہارس کلاس کے ساتھ Bonds کیسے حاصل کریں۔",
+    "BOND_FARM_DESC": "ہارس کلاس کا استعمال کرتے ہوئے Bonds حاصل کرنے کے لیے، پہلے کریٹ کھولیں، گھوڑے پر زین ڈالیں، پھر شروع کرنے کے لیے ٹوگل دبائیں۔ یہ فیچر بیٹا میں ہے اور ہو سکتا ہے ابھی تک ٹھیک کام نہ کرے۔ یہ آپ کو مستقبل میں مزید Bonds حاصل کرنے دے سکتا ہے۔ یہ فی الحال دستیاب خصوصیات ہیں۔",
+    "START_BOND": "بیٹا: Bonds خود بخود حاصل کریں (گھوڑا)",
+    "START_BOND_DESC": "گھوڑے کا استعمال کرتے ہوئے خود بخود Bonds حاصل کریں۔ صرف Premium۔",
+    "BOND_TIME": "ٹیلی پورٹ کے بعد Bonds کے لوڈ ہونے کا انتظار کریں۔",
+    "BOND_TIME_DESC": "ہر ٹیلی پورٹ کے بعد Bonds کے لوڈ ہونے کے لیے کتنے سیکنڈ انتظار کرنا ہے۔ صرف Premium۔",
+    "GIFT_STUFF": "Premium کی بجائے 500 Robux میں تمام درون گیم کریکٹر کلاسز اور ٹرینیں (ریل گاڑیاں) چاہتے ہیں؟",
+    "GIFT_STUFF_DESC": "500 Robux کے لیے، میں آپ کو تمام ان گیم کریکٹر کلاسز اور ٹرینیں (ریل گاڑیاں) تحفے میں دے سکتا ہوں۔ ان کی قیمت عام طور پر 3,000–5,000 Bonds ہوتی ہے۔ اگر آپ انہیں خریدنا چاہتے ہیں تو Ringta کو Discord پر براہ راست پیغام بھیجیں۔"
   },
   "id": {
     "HOME": "Beranda",
@@ -4909,7 +5059,17 @@
     "CONFIG_DELETE_OK": "Menghapus konfigurasi '%s'.",
     "CONFIG_DELETE_FAILED": "Tidak dapat menghapus konfigurasi '%s'.",
     "CONFIG_REFRESHED_TITLE": "Konfigurasi disegarkan",
-    "CONFIG_REFRESHED": "Daftar konfigurasi yang disimpan adalah yang terbaru."
+    "CONFIG_REFRESHED": "Daftar konfigurasi yang disimpan adalah yang terbaru.",
+    "AUTO_DRIVE": "Secara otomatis menggerakkan kereta ke depan",
+    "AUTO_DRIVE_DESC": "Saat Anda duduk di dalam kereta, gerakkan kereta ke depan secara otomatis.",
+    "BOND_FARMTHING": "Cara mendapatkan Bonds dengan kelas Kuda",
+    "BOND_FARM_DESC": "Untuk mendapatkan Bonds menggunakan kelas Kuda, buka peti terlebih dahulu, letakkan pelana di atas kuda, lalu tekan tombol untuk memulai. Fitur ini masih dalam versi beta dan mungkin belum berfungsi dengan baik. Ini mungkin memungkinkan Anda mendapatkan lebih banyak Bonds di masa mendatang. Ini adalah fitur-fitur yang tersedia saat ini.",
+    "START_BOND": "Beta: Dapatkan Bonds secara otomatis (Kuda)",
+    "START_BOND_DESC": "Otomatis mendapatkan Bonds menggunakan kudanya. Premium saja.",
+    "BOND_TIME": "Tunggu waktu hingga Bonds dimuat setelah teleportasi",
+    "BOND_TIME_DESC": "Berapa detik menunggu Bonds dimuat setelah setiap teleportasi. Premium saja.",
+    "GIFT_STUFF": "Ingin semua kelas karakter dalam game dan kereta (kendaraan kereta api) seharga 500 Robux, bukan Premium?",
+    "GIFT_STUFF_DESC": "Untuk 500 Robux, saya dapat menghadiahkan Anda semua kelas karakter dalam game dan kereta (kendaraan kereta api). Biasanya harganya 3.000–5.000 Bonds. Kirim pesan langsung ke Ringta di Discord jika Anda ingin membelinya."
   },
   "ms": {
     "HOME": "Laman Utama",
@@ -5216,7 +5376,17 @@
     "CONFIG_DELETE_OK": "Konfigurasi dipadamkan '%s'.",
     "CONFIG_DELETE_FAILED": "Tidak dapat memadamkan konfigurasi '%s'.",
     "CONFIG_REFRESHED_TITLE": "Konfigurasi dimuat semula",
-    "CONFIG_REFRESHED": "Senarai konfigurasi yang disimpan adalah terkini."
+    "CONFIG_REFRESHED": "Senarai konfigurasi yang disimpan adalah terkini.",
+    "AUTO_DRIVE": "Memandu kereta api ke hadapan secara automatik",
+    "AUTO_DRIVE_DESC": "Apabila anda duduk di dalam kereta api, gerakkannya ke hadapan secara automatik.",
+    "BOND_FARMTHING": "Bagaimana untuk mendapatkan Bonds dengan kelas Kuda",
+    "BOND_FARM_DESC": "Untuk mendapatkan Bonds menggunakan kelas Kuda, buka peti terlebih dahulu, letakkan pelana pada kuda, kemudian tekan togol untuk bermula. Ciri ini dalam versi beta dan mungkin belum berfungsi dengan baik lagi. Ia mungkin membolehkan anda mendapatkan lebih banyak Bonds pada masa hadapan. Ini adalah ciri yang tersedia pada masa ini.",
+    "START_BOND": "Beta: Dapatkan Bonds secara automatik (Kuda)",
+    "START_BOND_DESC": "Dapatkan Bonds secara automatik menggunakan kuda. Premium sahaja.",
+    "BOND_TIME": "Tunggu masa untuk Bonds dimuatkan selepas teleport",
+    "BOND_TIME_DESC": "Berapa saat untuk menunggu Bonds dimuatkan selepas setiap teleport. Premium sahaja.",
+    "GIFT_STUFF": "Mahukan semua kelas watak dalam permainan dan kereta api (kenderaan kereta api) untuk 500 Robux dan bukannya Premium?",
+    "GIFT_STUFF_DESC": "Untuk 500 Robux, saya boleh menghadiahkan anda semua kelas watak dalam permainan dan kereta api (kenderaan kereta api). Ia biasanya berharga 3,000–5,000 Bonds. Hantar Ringta mesej terus di Discord jika anda ingin membelinya."
   },
   "fil": {
     "HOME": "Tahanan",
@@ -5523,7 +5693,17 @@
     "CONFIG_DELETE_OK": "Tinanggal na configuration '%s'.",
     "CONFIG_DELETE_FAILED": "Hindi matanggal ang configuration na '%s'.",
     "CONFIG_REFRESHED_TITLE": "Na-refresh ang mga configuration ng",
-    "CONFIG_REFRESHED": "Ang naka-save na listahan ng pagsasaayos ay napapanahon."
+    "CONFIG_REFRESHED": "Ang naka-save na listahan ng pagsasaayos ay napapanahon.",
+    "AUTO_DRIVE": "Awtomatikong imaneho ang tren pasulong",
+    "AUTO_DRIVE_DESC": "Kapag nakaupo ka sa tren, awtomatikong iusad ito.",
+    "BOND_FARMTHING": "Paano makakuha ng Bonds sa klase ng Kabayo",
+    "BOND_FARM_DESC": "Para makakuha ng Bonds gamit ang Horse class, buksan muna ang crate, ilagay ang saddle sa kabayo, pagkatapos ay pindutin ang toggle para magsimula. Nasa beta ang feature na ito at maaaring hindi pa gumana nang maayos. Maaari nitong hayaan kang makakuha ng higit pang Bonds sa hinaharap. Ito ang mga tampok na kasalukuyang magagamit.",
+    "START_BOND": "Beta: Awtomatikong makakuha ng Bonds (Kabayo)",
+    "START_BOND_DESC": "Awtomatikong makakuha ng Bonds gamit ang kabayo. Premium lang.",
+    "BOND_TIME": "Maghintay ng oras para mag-load ang Bonds pagkatapos ng teleport",
+    "BOND_TIME_DESC": "Ilang segundo ang maghihintay para mag-load ang Bonds pagkatapos ng bawat teleport. Premium lang.",
+    "GIFT_STUFF": "Gusto mo ba ng lahat ng in-game na klase ng character at tren (mga sasakyang riles) para sa 500 Robux sa halip na Premium?",
+    "GIFT_STUFF_DESC": "Para sa 500 Robux, mairegalo ko sa inyo ang lahat ng in-game na klase ng character at tren (mga sasakyang riles). Karaniwan silang nagkakahalaga ng 3,000–5,000 Bonds. Magpadala ng Ringta ng direktang mensahe sa Discord kung gusto mong bilhin ang mga ito."
   },
   "vi": {
     "HOME": "Trang Chủ",
@@ -5830,7 +6010,17 @@
     "CONFIG_DELETE_OK": "Đã xóa cấu hình '%s'.",
     "CONFIG_DELETE_FAILED": "Không thể xóa cấu hình '%s'.",
     "CONFIG_REFRESHED_TITLE": "Cấu hình được làm mới",
-    "CONFIG_REFRESHED": "Danh sách cấu hình đã lưu được cập nhật."
+    "CONFIG_REFRESHED": "Danh sách cấu hình đã lưu được cập nhật.",
+    "AUTO_DRIVE": "Tự động lái tàu về phía trước",
+    "AUTO_DRIVE_DESC": "Khi bạn đã ngồi trên tàu, hãy tự động di chuyển về phía trước.",
+    "BOND_FARMTHING": "Cách nhận Bonds với lớp Ngựa",
+    "BOND_FARM_DESC": "Để nhận Bonds bằng lớp Ngựa, trước tiên hãy mở thùng, đặt yên lên ngựa, sau đó nhấn nút bật tắt để bắt đầu. Tính năng này đang ở giai đoạn thử nghiệm và có thể chưa hoạt động tốt. Nó có thể cho phép bạn nhận được nhiều Bonds hơn trong tương lai. Đây là những tính năng hiện có sẵn.",
+    "START_BOND": "Beta: Tự động nhận Bonds (Ngựa)",
+    "START_BOND_DESC": "Tự động nhận Bonds bằng ngựa. Chỉ Premium.",
+    "BOND_TIME": "Thời gian chờ để tải Bonds sau khi dịch chuyển",
+    "BOND_TIME_DESC": "Mất bao nhiêu giây để tải Bonds sau mỗi lần dịch chuyển. Chỉ Premium.",
+    "GIFT_STUFF": "Bạn muốn tất cả các lớp nhân vật trong trò chơi và xe lửa (phương tiện đường sắt) với giá 500 Robux thay vì Premium?",
+    "GIFT_STUFF_DESC": "Với 500 Robux, tôi có thể tặng bạn tất cả các lớp nhân vật trong trò chơi và đoàn tàu (phương tiện đường sắt). Chúng thường có giá 3.000–5.000 Bonds. Gửi tin nhắn trực tiếp cho Ringta trên Discord nếu bạn muốn mua chúng."
   },
   "th": {
     "HOME": "หน้าหลัก",
@@ -6137,7 +6327,17 @@
     "CONFIG_DELETE_OK": "ลบการกำหนดค่า '%s'",
     "CONFIG_DELETE_FAILED": "ไม่สามารถลบการกำหนดค่า '%s'",
     "CONFIG_REFRESHED_TITLE": "รีเฟรชการกำหนดค่า แล้ว",
-    "CONFIG_REFRESHED": "รายการการกำหนดค่าที่บันทึกไว้เป็นข้อมูลล่าสุด"
+    "CONFIG_REFRESHED": "รายการการกำหนดค่าที่บันทึกไว้เป็นข้อมูลล่าสุด",
+    "AUTO_DRIVE": "ขับเคลื่อนรถไฟไปข้างหน้าโดยอัตโนมัติ",
+    "AUTO_DRIVE_DESC": "เมื่อคุณนั่งอยู่ในรถไฟ ให้เคลื่อนไปข้างหน้าโดยอัตโนมัติ",
+    "BOND_FARMTHING": "วิธีรับ Bonds ด้วยคลาส Horse",
+    "BOND_FARM_DESC": "หากต้องการให้ Bonds โดยใช้คลาส Horse ให้เปิดลังก่อน วางอานไว้บนหลังม้า จากนั้นกดปุ่มสลับเพื่อเริ่มต้น คุณลักษณะนี้ยังอยู่ในรุ่นเบต้าและอาจทำงานได้ไม่ดีนัก มันอาจทำให้คุณได้รับ Bonds มากขึ้นในอนาคต นี่คือคุณสมบัติที่มีอยู่ในปัจจุบัน",
+    "START_BOND": "เบต้า: รับ Bonds โดยอัตโนมัติ (ม้า)",
+    "START_BOND_DESC": "รับ Bonds โดยอัตโนมัติโดยใช้ม้า Premium เท่านั้น",
+    "BOND_TIME": "รอเวลาโหลด Bonds หลังจากเทเลพอร์ต",
+    "BOND_TIME_DESC": "ใช้เวลากี่วินาทีในการรอให้ Bonds โหลดหลังจากการเทเลพอร์ตแต่ละครั้ง Premium เท่านั้น",
+    "GIFT_STUFF": "ต้องการคลาสตัวละครในเกมและรถไฟ (รถราง) ทั้งหมดในราคา 500 Robux แทนที่จะเป็น Premium หรือไม่",
+    "GIFT_STUFF_DESC": "สำหรับ 500 Robux ฉันสามารถมอบคลาสตัวละครในเกมและรถไฟ (ยานพาหนะราง) เป็นของขวัญให้กับคุณได้ โดยปกติจะมีราคา 3,000–5,000 Bonds ส่งข้อความตรงถึง Ringta ไปที่ Discord หากคุณต้องการซื้อ"
   },
   "ja": {
     "HOME": "ホーム",
@@ -6444,7 +6644,17 @@
     "CONFIG_DELETE_OK": "構成 '%s' が削除されました。",
     "CONFIG_DELETE_FAILED": "構成 '%s' を削除できませんでした。",
     "CONFIG_REFRESHED_TITLE": "構成が更新されました",
-    "CONFIG_REFRESHED": "保存された構成リストは最新です。"
+    "CONFIG_REFRESHED": "保存された構成リストは最新です。",
+    "GIFT_STUFF_DESC": "500 Robuxで、通常は3,000～5,000 Bonds相当のゲーム内キャラクター クラスと列車をすべてプレゼントできます。購入したい場合は、DiscordでRingtaにDMを送ってください。",
+    "AUTO_DRIVE": "列車を自動で前進させます",
+    "AUTO_DRIVE_DESC": "電車内で着席すると、自動的に前方に移動します。",
+    "BOND_FARMTHING": "Horse クラスで Bonds を取得する方法",
+    "BOND_FARM_DESC": "Horse クラスを使用して Bonds を取得するには、まず木箱を開け、馬にサドルを置き、トグルを押して開始します。この機能はベータ版であるため、まだうまく機能しない可能性があります。将来的にはさらに多くの Bonds を入手できるようになるかもしれません。これらは現在利用可能な機能です。",
+    "START_BOND": "ベータ版: Bonds を自動的に取得 (Horse)",
+    "START_BOND_DESC": "馬を使用して Bonds を自動的に取得します。 Premiumのみ。",
+    "BOND_TIME": "テレポート後に Bonds がロードされるまでの待ち時間",
+    "BOND_TIME_DESC": "各テレポート後に Bonds がロードされるまで待機する秒数。 Premiumのみ。",
+    "GIFT_STUFF": "ゲーム内のすべてのキャラクター クラスと列車 (鉄道車両) を Premium ではなく 500 Robux で購入したいですか?"
   },
   "it": {
     "HOME": "Casa",
@@ -6751,7 +6961,17 @@
     "CONFIG_DELETE_OK": "Configurazione eliminata '%s'.",
     "CONFIG_DELETE_FAILED": "Impossibile eliminare la configurazione '%s'.",
     "CONFIG_REFRESHED_TITLE": "Configurazioni aggiornate",
-    "CONFIG_REFRESHED": "L'elenco delle configurazioni salvate è aggiornato."
+    "CONFIG_REFRESHED": "L'elenco delle configurazioni salvate è aggiornato.",
+    "AUTO_DRIVE": "Guida automaticamente il treno in avanti",
+    "AUTO_DRIVE_DESC": "Quando sei seduto nel treno, spostalo automaticamente in avanti.",
+    "BOND_FARMTHING": "Come ottenere Bonds con la classe Cavallo",
+    "BOND_FARM_DESC": "Per ottenere Bonds utilizzando la classe Cavallo, apri prima la cassa, metti la sella sul cavallo, quindi premi l'interruttore per iniziare. Questa funzionalità è in versione beta e potrebbe non funzionare ancora bene. Potrebbe consentirti di ottenere più Bonds in futuro. Queste sono le funzionalità attualmente disponibili.",
+    "START_BOND": "Beta: ottieni Bonds automaticamente (Cavallo)",
+    "START_BOND_DESC": "Ottieni automaticamente Bonds usando il cavallo. Solo Premium.",
+    "BOND_TIME": "Tempo di attesa per il caricamento di Bonds dopo il teletrasporto",
+    "BOND_TIME_DESC": "Quanti secondi attendere il caricamento di Bonds dopo ogni teletrasporto. Solo Premium.",
+    "GIFT_STUFF": "Vuoi tutte le classi di personaggi e i treni (veicoli ferroviari) del gioco per 500 Robux invece di Premium?",
+    "GIFT_STUFF_DESC": "Per 500 Robux, posso regalarti tutte le classi di personaggi e i treni (veicoli ferroviari) del gioco. Normalmente costano 3.000–5.000 Bonds. Invia a Ringta un messaggio diretto su Discord se desideri acquistarli."
   },
   "nl": {
     "HOME": "Start",
@@ -7058,7 +7278,17 @@
     "CONFIG_DELETE_OK": "Configuratie '%s' verwijderd.",
     "CONFIG_DELETE_FAILED": "Kan configuratie '%s' niet verwijderen.",
     "CONFIG_REFRESHED_TITLE": "configuraties vernieuwd",
-    "CONFIG_REFRESHED": "De opgeslagen configuratielijst is actueel."
+    "CONFIG_REFRESHED": "De opgeslagen configuratielijst is actueel.",
+    "AUTO_DRIVE": "Laat de trein automatisch vooruit rijden",
+    "AUTO_DRIVE_DESC": "Wanneer u in de trein zit, beweegt u deze automatisch naar voren.",
+    "BOND_FARMTHING": "Hoe Bonds te verkrijgen met de paardenklasse",
+    "BOND_FARM_DESC": "Om Bonds te krijgen met behulp van de klasse Paard, open je eerst de kist, plaats je het zadel op het paard en druk je vervolgens op de schakelaar om te starten. Deze functie bevindt zich in de bètafase en werkt mogelijk nog niet goed. Mogelijk krijgt u hierdoor in de toekomst meer Bonds. Dit zijn de functies die momenteel beschikbaar zijn.",
+    "START_BOND": "Bèta: ontvang Bonds automatisch (paard)",
+    "START_BOND_DESC": "Verkrijg automatisch Bonds met behulp van het paard. Alleen Premium.",
+    "BOND_TIME": "Wachttijd totdat Bonds is geladen na teleporteren",
+    "BOND_TIME_DESC": "Hoeveel seconden er moeten worden gewacht totdat Bonds is geladen na elke teleport. Alleen Premium.",
+    "GIFT_STUFF": "Wil je alle in-game karakterklassen en treinen (spoorvoertuigen) voor 500 Robux in plaats van Premium?",
+    "GIFT_STUFF_DESC": "Voor 500 Robux kan ik je alle in-game karakterklassen en treinen (railvoertuigen) cadeau doen. Ze kosten normaal gesproken 3.000–5.000 Bonds. Stuur Ringta een direct bericht op Discord als u ze wilt kopen."
   },
   "el": {
     "HOME": "Αρχική",
@@ -7365,7 +7595,17 @@
     "CONFIG_DELETE_OK": "Διαγράφηκε η διαμόρφωση \"%s\".",
     "CONFIG_DELETE_FAILED": "Δεν ήταν δυνατή η διαγραφή της διαμόρφωσης \"%s\".",
     "CONFIG_REFRESHED_TITLE": "Οι διαμορφώσεις ανανεώθηκαν",
-    "CONFIG_REFRESHED": "Η αποθηκευμένη λίστα ρυθμίσεων είναι ενημερωμένη."
+    "CONFIG_REFRESHED": "Η αποθηκευμένη λίστα ρυθμίσεων είναι ενημερωμένη.",
+    "AUTO_DRIVE": "Οδηγήστε αυτόματα το τρένο προς τα εμπρός",
+    "AUTO_DRIVE_DESC": "Όταν κάθεστε στο τρένο, μετακινήστε το αυτόματα προς τα εμπρός.",
+    "BOND_FARMTHING": "Πώς να αποκτήσετε το Bonds με την κατηγορία Horse",
+    "BOND_FARM_DESC": "Για να αποκτήσετε το Bonds χρησιμοποιώντας την κατηγορία Horse, ανοίξτε πρώτα το κιβώτιο, βάλτε τη σέλα στο άλογο και μετά πατήστε το διακόπτη για να ξεκινήσετε. Αυτή η δυνατότητα είναι σε έκδοση beta και ενδέχεται να μην λειτουργεί καλά ακόμα. Μπορεί να σας επιτρέψει να αποκτήσετε περισσότερα Bonds στο μέλλον. Αυτές είναι οι λειτουργίες που είναι διαθέσιμες αυτήν τη στιγμή.",
+    "START_BOND": "Beta: Λήψη Bonds αυτόματα (άλογο)",
+    "START_BOND_DESC": "Λάβετε αυτόματα το Bonds χρησιμοποιώντας το άλογο. Premium μόνο.",
+    "BOND_TIME": "Χρόνος αναμονής για φόρτωση του Bonds μετά την τηλεμεταφορά",
+    "BOND_TIME_DESC": "Πόσα δευτερόλεπτα να περιμένετε να φορτώσει το Bonds μετά από κάθε τηλεμεταφορά. Premium μόνο.",
+    "GIFT_STUFF": "Θέλετε όλες τις κατηγορίες χαρακτήρων στο παιχνίδι και τα τρένα (σιδηροδρομικά οχήματα) για 500 Robux αντί για Premium;",
+    "GIFT_STUFF_DESC": "Για 500 Robux, μπορώ να σας δώσω όλες τις κατηγορίες χαρακτήρων στο παιχνίδι και τα τρένα (σιδηροδρομικά οχήματα). Συνήθως κοστίζουν 3.000–5.000 Bonds. Στείλτε Ringta ένα άμεσο μήνυμα στο Discord εάν θέλετε να το αγοράσετε."
   },
   "sv": {
     "HOME": "Hem",
@@ -7672,7 +7912,17 @@
     "CONFIG_DELETE_OK": "Raderad konfiguration '%s'.",
     "CONFIG_DELETE_FAILED": "Det gick inte att ta bort konfigurationen '%s'.",
     "CONFIG_REFRESHED_TITLE": "Konfigurationer uppdaterade",
-    "CONFIG_REFRESHED": "Den sparade konfigurationslistan är uppdaterad."
+    "CONFIG_REFRESHED": "Den sparade konfigurationslistan är uppdaterad.",
+    "AUTO_DRIVE": "Kör automatiskt tåget framåt",
+    "AUTO_DRIVE_DESC": "När du sitter i tåget flyttar du det automatiskt framåt.",
+    "BOND_FARMTHING": "Hur man får Bonds med hästklassen",
+    "BOND_FARM_DESC": "För att få Bonds med hästklassen, öppna lådan först, sätt sadeln på hästen och tryck sedan på reglaget för att starta. Den här funktionen är i beta och kanske inte fungerar bra ännu. Det kan låta dig få mer Bonds i framtiden. Det här är funktionerna som är tillgängliga för närvarande.",
+    "START_BOND": "Beta: Få Bonds automatiskt (häst)",
+    "START_BOND_DESC": "Få Bonds automatiskt med hjälp av hästen. Endast Premium.",
+    "BOND_TIME": "Väntetid för Bonds att ladda efter teleportering",
+    "BOND_TIME_DESC": "Hur många sekunder ska vänta på att Bonds ska laddas efter varje teleportering. Endast Premium.",
+    "GIFT_STUFF": "Vill du ha alla karaktärsklasser och tåg (rälsfordon) i spelet för 500 Robux istället för Premium?",
+    "GIFT_STUFF_DESC": "För 500 Robux kan jag ge dig alla karaktärsklasser och tåg (rälsfordon) i spelet. De kostar normalt 3 000–5 000 Bonds. Skicka Ringta ett direktmeddelande på Discord om du vill köpa dem."
   },
   "da": {
     "HOME": "Hjem",
@@ -7979,7 +8229,17 @@
     "CONFIG_DELETE_OK": "Slettet konfiguration '%s'.",
     "CONFIG_DELETE_FAILED": "Kunne ikke slette konfigurationen '%s'.",
     "CONFIG_REFRESHED_TITLE": "Konfigurationer opdateret",
-    "CONFIG_REFRESHED": "Den gemte konfigurationsliste er opdateret."
+    "CONFIG_REFRESHED": "Den gemte konfigurationsliste er opdateret.",
+    "AUTO_DRIVE": "Kør automatisk toget fremad",
+    "AUTO_DRIVE_DESC": "Når du sidder i toget, skal du automatisk flytte det fremad.",
+    "BOND_FARMTHING": "Sådan får du Bonds med hesteklassen",
+    "BOND_FARM_DESC": "For at få Bonds til at bruge hesteklassen skal du først åbne kassen, sætte sadlen på hesten og derefter trykke på knappen for at starte. Denne funktion er i beta og fungerer muligvis ikke godt endnu. Det kan give dig mulighed for at få mere Bonds i fremtiden. Disse funktioner er tilgængelige i øjeblikket.",
+    "START_BOND": "Beta: Få Bonds automatisk (hest)",
+    "START_BOND_DESC": "Få automatisk Bonds ved hjælp af hesten. Kun Premium.",
+    "BOND_TIME": "Ventetid på, at Bonds indlæses efter teleportering",
+    "BOND_TIME_DESC": "Hvor mange sekunder der skal vente på, at Bonds indlæses efter hver teleportering. Kun Premium.",
+    "GIFT_STUFF": "Vil du have alle karakterklasser og tog (skinnekøretøjer) i spillet for 500 Robux i stedet for Premium?",
+    "GIFT_STUFF_DESC": "For 500 Robux kan jeg give dig alle karakterklasser og tog (skinnekøretøjer) i spillet. De koster normalt 3.000–5.000 Bonds. Send Ringta en direkte besked på Discord, hvis du vil købe dem."
   },
   "no": {
     "HOME": "Hjem",
@@ -8286,7 +8546,17 @@
     "CONFIG_DELETE_OK": "Slettet konfigurasjonen '%s'.",
     "CONFIG_DELETE_FAILED": "Kunne ikke slette konfigurasjonen '%s'.",
     "CONFIG_REFRESHED_TITLE": "konfigurasjoner er oppdatert",
-    "CONFIG_REFRESHED": "Den lagrede konfigurasjonslisten er oppdatert."
+    "CONFIG_REFRESHED": "Den lagrede konfigurasjonslisten er oppdatert.",
+    "AUTO_DRIVE": "Kjør toget automatisk fremover",
+    "AUTO_DRIVE_DESC": "Når du sitter i toget, flytt det automatisk fremover.",
+    "BOND_FARMTHING": "Hvordan få Bonds med hesteklassen",
+    "BOND_FARM_DESC": "For å få Bonds til å bruke hesteklassen, åpne kassen først, sett salen på hesten og trykk deretter på bryteren for å starte. Denne funksjonen er i beta og fungerer kanskje ikke bra ennå. Det kan la deg få mer Bonds i fremtiden. Dette er funksjonene som er tilgjengelige for øyeblikket.",
+    "START_BOND": "Beta: Få Bonds automatisk (hest)",
+    "START_BOND_DESC": "Få automatisk Bonds ved å bruke hesten. Kun Premium.",
+    "BOND_TIME": "Ventetid for Bonds å laste etter teleportering",
+    "BOND_TIME_DESC": "Hvor mange sekunder skal vente på at Bonds skal lastes etter hver teleportering. Kun Premium.",
+    "GIFT_STUFF": "Vil du ha alle karakterklasser og tog (skinnekjøretøyer) i spillet for 500 Robux i stedet for Premium?",
+    "GIFT_STUFF_DESC": "For 500 Robux kan jeg gi deg alle karakterklasser og tog (skinnekjøretøyer) i spillet. De koster normalt 3000–5000 Bonds. Send Ringta en direktemelding på Discord hvis du ønsker å kjøpe dem."
   },
   "pl": {
     "HOME": "Start",
@@ -8593,7 +8863,17 @@
     "CONFIG_DELETE_OK": "Usunięto konfigurację „%s”.",
     "CONFIG_DELETE_FAILED": "Nie można usunąć konfiguracji „%s”.",
     "CONFIG_REFRESHED_TITLE": "Konfiguracje zostały odświeżone",
-    "CONFIG_REFRESHED": "Zapisana lista konfiguracji jest aktualna."
+    "CONFIG_REFRESHED": "Zapisana lista konfiguracji jest aktualna.",
+    "AUTO_DRIVE": "Automatycznie prowadź pociąg do przodu",
+    "AUTO_DRIVE_DESC": "Kiedy już zasiądziesz w pociągu, automatycznie przesuń go do przodu.",
+    "BOND_FARMTHING": "Jak zdobyć Bonds z klasą Koń",
+    "BOND_FARM_DESC": "Aby uzyskać Bonds przy użyciu klasy Koń, najpierw otwórz skrzynię, załóż siodło na konia, a następnie naciśnij przełącznik, aby rozpocząć. Ta funkcja jest w fazie beta i może jeszcze nie działać dobrze. Może w przyszłości pozwoli ci to uzyskać więcej Bonds. To są obecnie dostępne funkcje.",
+    "START_BOND": "Beta: Uzyskaj Bonds automatycznie (Koń)",
+    "START_BOND_DESC": "Automatycznie uzyskaj Bonds za pomocą konia. Tylko Premium.",
+    "BOND_TIME": "Czas oczekiwania na załadowanie Bonds po teleportacji",
+    "BOND_TIME_DESC": "Ile sekund należy czekać na załadowanie Bonds po każdej teleportacji. Tylko Premium.",
+    "GIFT_STUFF": "Chcesz wszystkie klasy postaci w grze i pociągi (pojazdy szynowe) za 500 Robux zamiast Premium?",
+    "GIFT_STUFF_DESC": "Za 500 Robux mogę podarować Ci wszystkie klasy postaci i pociągi (pojazdy szynowe) w grze. Zwykle kosztują 3 000–5 000 Bonds. Wyślij Ringta bezpośrednią wiadomość na Discord, jeśli chcesz je kupić."
   },
   "uk": {
     "HOME": "Головна",
@@ -8900,7 +9180,17 @@
     "CONFIG_DELETE_OK": "Видалена конфігурація \"%s\".",
     "CONFIG_DELETE_FAILED": "Не вдалося видалити конфігурацію \"%s\".",
     "CONFIG_REFRESHED_TITLE": "Конфігурації оновлено",
-    "CONFIG_REFRESHED": "Збережений список конфігурації актуальний."
+    "CONFIG_REFRESHED": "Збережений список конфігурації актуальний.",
+    "AUTO_DRIVE": "Автоматично вести поїзд вперед",
+    "AUTO_DRIVE_DESC": "Коли ви сідаєте в поїзд, автоматично рухайте його вперед.",
+    "BOND_FARMTHING": "Як отримати Bonds з класом Horse",
+    "BOND_FARM_DESC": "Щоб отримати Bonds за допомогою класу «Кінь», спочатку відкрийте ящик, покладіть сідло на коня, а потім натисніть перемикач, щоб почати. Ця функція знаходиться на стадії бета-версії та може ще не працювати належним чином. Це може дозволити вам отримати більше Bonds у майбутньому. Це функції, доступні на даний момент.",
+    "START_BOND": "Бета: автоматично отримайте Bonds (Horse)",
+    "START_BOND_DESC": "Автоматично отримати Bonds за допомогою коня. Тільки Premium.",
+    "BOND_TIME": "Зачекайте, поки Bonds завантажиться після телепортації",
+    "BOND_TIME_DESC": "Скільки секунд чекати завантаження Bonds після кожного телепорту. Тільки Premium.",
+    "GIFT_STUFF": "Хочете отримати всі ігрові класи персонажів і потяги (залізничні транспортні засоби) за 500 Robux замість Premium?",
+    "GIFT_STUFF_DESC": "За 500 Robux я можу подарувати вам усім ігрові класи персонажів і поїзди (залізничні транспортні засоби). Зазвичай вони коштують 3000–5000 Bonds. Надішліть Ringta пряме повідомлення на Discord, якщо ви хочете їх придбати."
   },
   "ro": {
     "HOME": "Acasă",
@@ -9207,7 +9497,17 @@
     "CONFIG_DELETE_OK": "Configurația „%s” a fost ștearsă.",
     "CONFIG_DELETE_FAILED": "Nu s-a putut șterge configurația „%s”.",
     "CONFIG_REFRESHED_TITLE": "Configurații reîmprospătate",
-    "CONFIG_REFRESHED": "Lista de configurare salvată este actualizată."
+    "CONFIG_REFRESHED": "Lista de configurare salvată este actualizată.",
+    "AUTO_DRIVE": "Conduceți automat trenul înainte",
+    "AUTO_DRIVE_DESC": "Când sunteți așezat în tren, deplasați-l automat înainte.",
+    "BOND_FARMTHING": "Cum să obțineți Bonds cu clasa Horse",
+    "BOND_FARM_DESC": "Pentru a obține Bonds folosind clasa Horse, deschideți mai întâi cutia, puneți șaua pe cal, apoi apăsați comutatorul pentru a începe. Această funcție este în versiune beta și este posibil să nu funcționeze încă bine. Vă poate permite să obțineți mai multe Bonds în viitor. Acestea sunt caracteristicile disponibile în prezent.",
+    "START_BOND": "Beta: Obțineți automat Bonds (cal)",
+    "START_BOND_DESC": "Obțineți automat Bonds folosind calul. Doar Premium.",
+    "BOND_TIME": "Timpul de așteptare pentru ca Bonds să se încarce după teleportare",
+    "BOND_TIME_DESC": "Câte secunde să așteptați ca Bonds să se încarce după fiecare teleport. Doar Premium.",
+    "GIFT_STUFF": "Vrei toate clasele de personaje din joc și trenurile (vehicule feroviare) pentru 500 Robux în loc de Premium?",
+    "GIFT_STUFF_DESC": "Pentru 500 Robux, vă pot oferi toate clasele de personaje din joc și trenurile (vehicule feroviare). Ele costă în mod normal 3.000–5.000 Bonds. Trimiteți Ringta un mesaj direct pe Discord dacă doriți să le cumpărați."
   },
   "cs": {
     "HOME": "Domů",
@@ -9514,7 +9814,17 @@
     "CONFIG_DELETE_OK": "Smazaná konfigurace '%s'.",
     "CONFIG_DELETE_FAILED": "Nelze smazat konfiguraci '%s'.",
     "CONFIG_REFRESHED_TITLE": "Konfigurace byla obnovena",
-    "CONFIG_REFRESHED": "Uložený seznam konfigurace je aktuální."
+    "CONFIG_REFRESHED": "Uložený seznam konfigurace je aktuální.",
+    "AUTO_DRIVE": "Automaticky pohánět vlak vpřed",
+    "AUTO_DRIVE_DESC": "Když sedíte ve vlaku, automaticky jej posuňte dopředu.",
+    "BOND_FARMTHING": "Jak získat Bonds s třídou koně",
+    "BOND_FARM_DESC": "Chcete-li získat Bonds pomocí třídy Horse, nejprve otevřete bednu, nasaďte na koně sedlo a poté začněte stisknutím přepínače. Tato funkce je ve verzi beta a zatím nemusí dobře fungovat. V budoucnu vám to může umožnit získat více Bonds. Toto jsou aktuálně dostupné funkce.",
+    "START_BOND": "Beta: Získejte Bonds automaticky (kůň)",
+    "START_BOND_DESC": "Automaticky získejte Bonds pomocí koně. Pouze Premium.",
+    "BOND_TIME": "Po teleportu počkejte, než se Bonds načte",
+    "BOND_TIME_DESC": "Kolik sekund čekáte na načtení Bonds po každém teleportu. Pouze Premium.",
+    "GIFT_STUFF": "Chcete všechny třídy postav a vlaky (kolejová vozidla) ve hře za 500 Robux místo Premium?",
+    "GIFT_STUFF_DESC": "Za 500 Robux vám mohu darovat všechny třídy postav ve hře a vlaky (kolejová vozidla). Normálně stojí 3 000–5 000 Bonds. Pokud si je chcete koupit, pošlete Ringta přímou zprávu na Discord."
   },
   "hu": {
     "HOME": "Főoldal",
@@ -9821,7 +10131,17 @@
     "CONFIG_DELETE_OK": "A „%s” konfiguráció törölve.",
     "CONFIG_DELETE_FAILED": "Nem sikerült törölni a „%s” konfigurációt.",
     "CONFIG_REFRESHED_TITLE": "A konfigurációk frissítve",
-    "CONFIG_REFRESHED": "A mentett konfigurációs lista naprakész."
+    "CONFIG_REFRESHED": "A mentett konfigurációs lista naprakész.",
+    "AUTO_DRIVE": "A vonat automatikus előrehajtása",
+    "AUTO_DRIVE_DESC": "Amikor a vonaton ül, automatikusan mozgassa előre.",
+    "BOND_FARMTHING": "Hogyan szerezhető be Bonds a Ló órával",
+    "BOND_FARM_DESC": "Ahhoz, hogy Bonds-et kapjon a Ló osztály használatával, először nyissa ki a ládát, tegye fel a nyerget a lóra, majd nyomja meg a kapcsolót az indításhoz. Ez a funkció béta állapotban van, és előfordulhat, hogy még nem működik megfelelően. Lehetséges, hogy a jövőben több Bonds-et kaphat. Ezek a jelenleg elérhető funkciók.",
+    "START_BOND": "Béta: Bonds automatikus letöltése (ló)",
+    "START_BOND_DESC": "Bonds automatikus beszerzése a ló használatával. Csak Premium.",
+    "BOND_TIME": "Várjon, amíg a Bonds betöltődik a teleportálás után",
+    "BOND_TIME_DESC": "Hány másodpercet kell várni a Bonds betöltésére minden teleport után. Csak Premium.",
+    "GIFT_STUFF": "Szeretne minden játékon belüli karakterosztályt és vonatot (vasúti járművek) 500 Robux-ért Premium helyett?",
+    "GIFT_STUFF_DESC": "500 Robux-ért ajándékozhatok minden játékon belüli karakterosztályt és vonatot (vasúti járművek). Általában 3000–5000 Bonds-be kerülnek. Ha meg szeretné vásárolni, küldjön közvetlen üzenetet a Ringta-nek a Discord címen."
   },
   "he": {
     "HOME": "ראשי",
@@ -10128,7 +10448,17 @@
     "CONFIG_DELETE_OK": "תצורה שנמחקה '%s'.",
     "CONFIG_DELETE_FAILED": "לא ניתן למחוק את התצורה '%s'.",
     "CONFIG_REFRESHED_TITLE": "תצורות רענון",
-    "CONFIG_REFRESHED": "רשימת התצורה השמורה מעודכנת."
+    "CONFIG_REFRESHED": "רשימת התצורה השמורה מעודכנת.",
+    "AUTO_DRIVE": "הסע אוטומטית את הרכבת קדימה",
+    "AUTO_DRIVE_DESC": "כאשר אתה יושב ברכבת, הזז אותה אוטומטית קדימה.",
+    "BOND_FARMTHING": "כיצד להשיג Bonds עם כיתת הסוס",
+    "BOND_FARM_DESC": "כדי לקבל את Bonds באמצעות מחלקת הסוס, פתח את הארגז תחילה, הנח את האוכף על הסוס, ולאחר מכן לחץ על המתג כדי להתחיל. תכונה זו נמצאת בגרסת בטא ואולי עדיין לא תעבוד טוב. זה עשוי לאפשר לך לקבל יותר Bonds בעתיד. אלה התכונות הזמינות כרגע.",
+    "START_BOND": "בטא: קבל Bonds באופן אוטומטי (סוס)",
+    "START_BOND_DESC": "השג אוטומטית את Bonds באמצעות הסוס. Premium בלבד.",
+    "BOND_TIME": "זמן המתנה לטעינת Bonds לאחר טלפורט",
+    "BOND_TIME_DESC": "כמה שניות לחכות לטעינת Bonds לאחר כל טלפורט. Premium בלבד.",
+    "GIFT_STUFF": "רוצה את כל שיעורי הדמויות והרכבות במשחק (רכבי רכבת) עבור 500 Robux במקום Premium?",
+    "GIFT_STUFF_DESC": "תמורת 500 Robux, אני יכול לתת לך מתנה לכל שיעורי הדמויות והרכבות במשחק (רכבות). בדרך כלל הם עולים 3,000–5,000 Bonds. שלח ל-Ringta הודעה ישירה ב-Discord אם אתה רוצה לקנות אותם."
   },
   "fa": {
     "HOME": "خانه",
@@ -10435,7 +10765,17 @@
     "CONFIG_DELETE_OK": "پیکربندی \"%s\" حذف شد.",
     "CONFIG_DELETE_FAILED": "پیکربندی \"%s\" را نمی توان حذف کرد.",
     "CONFIG_REFRESHED_TITLE": "پیکربندی به روز شد",
-    "CONFIG_REFRESHED": "لیست پیکربندی ذخیره شده به روز است."
+    "CONFIG_REFRESHED": "لیست پیکربندی ذخیره شده به روز است.",
+    "AUTO_DRIVE": "قطار را به طور خودکار به جلو برانید",
+    "AUTO_DRIVE_DESC": "هنگامی که در قطار نشسته اید، به طور خودکار آن را به جلو حرکت دهید.",
+    "BOND_FARMTHING": "نحوه دریافت Bonds با کلاس اسب",
+    "BOND_FARM_DESC": "برای دریافت Bonds با استفاده از کلاس Horse، ابتدا جعبه را باز کنید، زین را روی اسب قرار دهید، سپس کلید را فشار دهید تا شروع شود. این ویژگی در نسخه بتا است و ممکن است هنوز به خوبی کار نکند. ممکن است به شما امکان دهد در آینده Bonds بیشتری دریافت کنید. اینها ویژگی هایی هستند که در حال حاضر در دسترس هستند.",
+    "START_BOND": "بتا: Bonds را به صورت خودکار دریافت کنید (اسب)",
+    "START_BOND_DESC": "به طور خودکار Bonds را با استفاده از اسب دریافت کنید. فقط Premium.",
+    "BOND_TIME": "زمان صبر کنید تا Bonds پس از تله پورت بارگیری شود",
+    "BOND_TIME_DESC": "چند ثانیه منتظر بمانید تا Bonds بعد از هر تله پورت بارگیری شود. فقط Premium.",
+    "GIFT_STUFF": "همه کلاس‌ها و قطارهای شخصیت‌های درون بازی (وسایل نقلیه ریلی) را به جای Premium 500 Robux می‌خواهید؟",
+    "GIFT_STUFF_DESC": "برای 500 Robux، می‌توانم به همه کلاس‌ها و قطارهای شخصیت‌های درون بازی (وسایل نقلیه ریلی) به شما هدیه بدهم. آنها معمولاً 3000 تا 5000 Bonds قیمت دارند. اگر می خواهید Ringta را بخرید، یک پیام مستقیم به Discord ارسال کنید."
   },
   "sw": {
     "HOME": "Nyumbani",
@@ -10742,6 +11082,16 @@
     "CONFIG_DELETE_OK": "Imefuta usanidi '%s'.",
     "CONFIG_DELETE_FAILED": "Haikuweza kufuta usanidi '%s'.",
     "CONFIG_REFRESHED_TITLE": "Mipangilio ya imeonyeshwa upya",
-    "CONFIG_REFRESHED": "Orodha ya usanidi iliyohifadhiwa imesasishwa."
+    "CONFIG_REFRESHED": "Orodha ya usanidi iliyohifadhiwa imesasishwa.",
+    "AUTO_DRIVE": "Endesha treni mbele kiotomatiki",
+    "AUTO_DRIVE_DESC": "Ukiwa umeketi kwenye treni, isogeze mbele kiotomatiki.",
+    "BOND_FARMTHING": "Jinsi ya kupata Bonds na darasa la Farasi",
+    "BOND_FARM_DESC": "Ili kupata Bonds kwa kutumia darasa la Farasi, fungua kreti kwanza, weka tandiko juu ya farasi, kisha ubonyeze kitufe cha kugeuza ili kuanza. Kipengele hiki kiko kwenye beta na huenda kisifanye kazi vizuri bado. Huenda ikakuruhusu kupata Bonds zaidi katika siku zijazo. Hivi ndivyo vipengele vinavyopatikana kwa sasa.",
+    "START_BOND": "Beta: Pata Bonds moja kwa moja (Farasi)",
+    "START_BOND_DESC": "Pata Bonds kiotomatiki kwa kutumia farasi. Premium pekee.",
+    "BOND_TIME": "Muda wa kusubiri kwa Bonds kupakia baada ya teleport",
+    "BOND_TIME_DESC": "Ni sekunde ngapi za kusubiri Bonds ipake baada ya kila kituo cha mawasiliano. Premium pekee.",
+    "GIFT_STUFF": "Je, ungependa madarasa na treni zote za wahusika wa ndani ya mchezo (magari ya reli) kwa 500 Robux badala ya Premium?",
+    "GIFT_STUFF_DESC": "Kwa 500 Robux, ninaweza kukuzawadi madarasa na treni za wahusika wote wa ndani ya mchezo (magari ya reli). Kwa kawaida hugharimu 3,000–5,000 Bonds. Tuma Ringta ujumbe wa moja kwa moja kwenye Discord ikiwa unataka kuzinunua."
   }
 }
