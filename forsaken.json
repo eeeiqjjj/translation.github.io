@@ -1,7 +1,5 @@
 {
   "en": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -326,11 +324,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "es": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -655,11 +653,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "pt": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -984,11 +982,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "fr": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -1313,11 +1311,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "de": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -1642,11 +1640,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ru": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -1971,11 +1969,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "tr": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -2300,11 +2298,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ko": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -2629,11 +2627,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "zh-cn": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -2958,11 +2956,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ar": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -3287,11 +3285,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "hi": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -3616,11 +3614,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "bn": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -3945,11 +3943,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ta": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -4274,11 +4272,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "pa": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -4603,11 +4601,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ur": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -4932,11 +4930,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "id": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -5261,11 +5259,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ms": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -5590,11 +5588,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "fil": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -5919,11 +5917,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "vi": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -6248,11 +6246,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "th": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -6577,11 +6575,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ja": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -6906,11 +6904,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "it": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -7235,11 +7233,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "nl": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -7564,11 +7562,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "el": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -7893,11 +7891,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "sv": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -8222,11 +8220,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "da": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -8551,11 +8549,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "no": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -8880,11 +8878,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "pl": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -9209,11 +9207,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "uk": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -9538,11 +9536,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "ro": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -9867,11 +9865,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "cs": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -10196,11 +10194,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "hu": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -10525,11 +10523,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "he": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -10854,11 +10852,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "fa": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -11183,11 +11181,11 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   },
   "sw": {
-    "UI_LANGUAGE": "Language",
-    "UI_SELECT_YOUR_LANGUAGE": "Select your language.",
     "RINGTA_SCRIPTS": "RINGTA SCRIPTS",
     "OPEN_RINGTA_SCRIPTS": "Open RINGTA SCRIPTS",
     "HOME": "Home",
@@ -11512,6 +11510,8 @@
     "ENABLE_AIMBOT": "Enable Aimbot",
     "AIMBOT_ABILITIES": "Aimbot Abilities",
     "CAMERA_MODE": "Camera Mode",
-    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view"
+    "HRP_TURNS_CHARACTER": "HRP turns your character, Camera turns your view",
+    "LANG_LABEL": "Language",
+    "LANG_DESC": "Select your language."
   }
 }
